@@ -1,6 +1,8 @@
 ## Legal
 _This concerns the NatureSounds plugin by TheBlockBender / JustDJplease._
 
+Found a bug? Asking for support? You can create an issue here or [contact me](https://www.spigotmc.org/conversations/add?to=JustDJplease)!
+
 ### Information for the buyer / viewer of this repository:
 You are allowed to:
 * Modify this code, and use it for personal projects. (Private servers, small networks)
