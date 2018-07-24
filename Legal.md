@@ -20,3 +20,6 @@ You are NOT allowed to:
 * I am under no obligation to keep maintaining this plugin.
 * I am free to change the price of this resource, without notification.
 * I am allowed to change these terms at any moment, without notification.
+
+### Information for fellow developers:
+Want to use part of my plugin, contribute to the resource or have questions, [contact me](https://www.spigotmc.org/conversations/add?to=JustDJplease).
