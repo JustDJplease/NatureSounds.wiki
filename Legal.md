@@ -14,6 +14,7 @@ You are NOT allowed to:
 ### Information for the buyer / guardian:
 * Make sure you have your parents / guardians permission before you buy!
 * In general, refunds are not allowed. However, I can make an exception to this if you contact me prior to refunding. If your son / daughter bought this plugin without your permission, please contact me.
-* I would like to provide support, but I am under no obligation to provide support and I will do so at my own discretion.
+* I am under no obligation to provide support and I will do so at my own discretion.
+* I am under no obligation to keep maintaining this plugin.
 * I am free to change the price of this resource, without notification.
 * I am allowed to change these terms at any moment, without notification.
