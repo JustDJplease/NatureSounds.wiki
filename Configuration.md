@@ -33,4 +33,5 @@ debug: false
 **Highlighting a few options:**
 * `interval`: Allows you to control how fast this plugin runs & sends sounds to players.
 * `port`: A free port on your hosting machine.
+
 The latest version of this file can be found here [config.yml](https://github.com/JustDJplease/NatureSounds/blob/master/src/main/resources/config.yml).)
