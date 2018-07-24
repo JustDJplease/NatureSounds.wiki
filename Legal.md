@@ -1,5 +1,5 @@
 ## Legal
-This concerns the NatureSounds plugin by TheBlockBender / JustDJplease.
+_This concerns the NatureSounds plugin by TheBlockBender / JustDJplease._
 
 ### Information for the buyer / viewer of this repository:
 You are allowed to:
