@@ -3,6 +3,7 @@
 * **Q:** What versions of Minecraft does this plugin support?
 * **A:** This plugin has been tested on Spigot 1.13 and will (likely) support future updates.
 
+
 * **Q:** Can you add ... as a feature / condition?
 * **A:** Feel free to suggest features or additional conditions via PM / Issue tickets. 
 
