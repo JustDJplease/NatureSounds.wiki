@@ -11,7 +11,7 @@ A few files and folders will appear in the `plugins/NatureSounds` directory.
 * `language.yml` Messages configuration file.
 
 ### The config.yml
-`# General Configuration file for NatureSounds plugin.
+```# General Configuration file for NatureSounds plugin.
 # Changes is this file are only applied on a complete server restart!
 
 # The amount of seconds between so called 'sound checks'.
@@ -28,4 +28,9 @@ port: 8080
 # Debugging output is disabled by default, as it might lead to unwanted spam in the console.
 # There is no need to enable this, unless you're struggling to get the plugin to work and need help.
 # If you send me a PM on the Spigot Forums, I will often ask you to enable this.
-debug: false` (view an up to date version [here](https://github.com/JustDJplease/NatureSounds/blob/master/src/main/resources/config.yml).)
+debug: false
+```
+**Highlighting a few options:**
+* `interval`: Allows you to control how fast this plugin runs & sends sounds to players.
+* `port`: A free port on your hosting machine.
+The latest version of this file can be found here [config.yml](https://github.com/JustDJplease/NatureSounds/blob/master/src/main/resources/config.yml).)
