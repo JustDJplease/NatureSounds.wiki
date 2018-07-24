@@ -22,4 +22,4 @@ You are NOT allowed to:
 * I am allowed to change these terms at any moment, without notification.
 
 ### Information for fellow developers:
-Want to use part of my plugin, contribute to the resource or have questions, [contact me](https://www.spigotmc.org/conversations/add?to=JustDJplease).
+Want to use part of my plugin, contribute to the resource or do you simply have questions? [contact me](https://www.spigotmc.org/conversations/add?to=JustDJplease).
