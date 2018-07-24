@@ -5,8 +5,8 @@ Found a bug? Asking for support? You can create an issue here or [contact me](ht
 
 ## Content
 * Introduction
-* [Setup & Requirements](https://github.com/JustDJplease/NatureSounds/wiki/1)-Setup-&-Requirements)
-* [Configuration](https://github.com/JustDJplease/NatureSounds/wiki/2)-Configuration)
+* [Setup & Requirements](https://github.com/JustDJplease/NatureSounds/wiki/1.-Setup-&-Requirements)
+* [Configuration](https://github.com/JustDJplease/NatureSounds/wiki/2.-Configuration)
 * FAQ
 * Legal
 
